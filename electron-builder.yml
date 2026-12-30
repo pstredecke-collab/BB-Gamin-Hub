@@ -1,0 +1,52 @@
+appId: de.beerenbande.gaminghub
+productName: Beerenbande Gaming Hub
+copyright: Copyright © 2026 BEERENBANDE
+
+directories:
+  buildResources: build
+  output: release
+
+files:
+  - out/**/*
+  - package.json
+  - "!**/*.map"
+  - "!node_modules/sql.js/dist/sql-asm*"
+  - "!node_modules/sql.js/dist/sql-wasm-debug*"
+
+extraResources:
+  - from: resources
+    to: .
+    filter:
+      - "**/*"
+
+asar: true
+
+publish:
+  - provider: generic
+    url: https://community.beerenbande.eu/updates/
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: build/icon.ico
+  artifactName: Beerenbande-Gaming-Hub-Setup.${ext}
+  requestedExecutionLevel: asInvoker
+  legalTrademarks: BEERENBANDE GAMING HUB
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: true
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: always
+  createStartMenuShortcut: true
+  shortcutName: BEERENBANDE GAMING HUB
+  uninstallDisplayName: BEERENBANDE GAMING HUB
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  installerHeaderIcon: build/icon.ico
+  deleteAppDataOnUninstall: false
+  runAfterFinish: true
+  artifactName: Beerenbande-Gaming-Hub-Setup.${ext}

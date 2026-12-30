@@ -1,0 +1,16 @@
+node_modules/
+out/
+release/
+dist/
+.dev-data/
+.dev/
+dist-web/
+*.log
+.DS_Store
+Thumbs.db
+coverage/
+tests/.tmp/
+.env
+.env.*
+*.sqlite
+*.sqlite-*

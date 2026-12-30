@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d121b"/>
+      <stop offset="0.5" stop-color="#0d0910"/>
+      <stop offset="1" stop-color="#060508"/>
+    </linearGradient>
+    <radialGradient id="glowRed" cx="0.28" cy="0.16" r="0.82">
+      <stop offset="0" stop-color="#e11d48" stop-opacity="0.42"/>
+      <stop offset="0.45" stop-color="#9f1239" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0.82" cy="0.88" r="0.72">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity="0.46"/>
+      <stop offset="0.55" stop-color="#4c1d95" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fb7185"/>
+      <stop offset="0.5" stop-color="#be123c"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <radialGradient id="berry" cx="0.34" cy="0.27" r="0.82">
+      <stop offset="0" stop-color="#ff97a6"/>
+      <stop offset="0.2" stop-color="#f43f5e"/>
+      <stop offset="0.52" stop-color="#be123c"/>
+      <stop offset="0.8" stop-color="#7c0f2c"/>
+      <stop offset="1" stop-color="#360615"/>
+    </radialGradient>
+    <radialGradient id="berryDeep" cx="0.36" cy="0.3" r="0.84">
+      <stop offset="0" stop-color="#fb7185"/>
+      <stop offset="0.22" stop-color="#e11d48"/>
+      <stop offset="0.56" stop-color="#9f1239"/>
+      <stop offset="0.82" stop-color="#65102b"/>
+      <stop offset="1" stop-color="#2c0512"/>
+    </radialGradient>
+    <linearGradient id="leafLeft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c4b5fd"/>
+      <stop offset="0.45" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#34127a"/>
+    </linearGradient>
+    <linearGradient id="leafRight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e879f9"/>
+      <stop offset="0.45" stop-color="#9333ea"/>
+      <stop offset="1" stop-color="#3b157f"/>
+    </linearGradient>
+    <linearGradient id="stem" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ddd6fe"/>
+      <stop offset="0.45" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#3b157f"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="22" stdDeviation="26" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+    <filter id="softSmall" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+
+  <rect x="36" y="36" width="952" height="952" rx="222" fill="url(#bg)"/>
+  <rect x="36" y="36" width="952" height="952" rx="222" fill="url(#glowRed)"/>
+  <rect x="36" y="36" width="952" height="952" rx="222" fill="url(#glowViolet)"/>
+  <rect x="58" y="58" width="908" height="908" rx="200" fill="none" stroke="url(#rim)" stroke-width="5" opacity="0.55"/>
+  <rect x="76" y="76" width="872" height="872" rx="184" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.05"/>
+
+  <circle cx="512" cy="566" r="368" fill="none" stroke="url(#rim)" stroke-width="4" opacity="0.2"/>
+  <circle cx="512" cy="566" r="404" fill="none" stroke="url(#rim)" stroke-width="3" opacity="0.1" stroke-dasharray="4 26" stroke-linecap="round"/>
+
+  <ellipse cx="512" cy="652" rx="292" ry="252" fill="#e11d48" opacity="0.32" filter="url(#soft)"/>
+  <ellipse cx="548" cy="392" rx="220" ry="156" fill="#7c3aed" opacity="0.36" filter="url(#soft)"/>
+
+  <g fill="#fda4af" opacity="0.8">
+    <path d="M 246 300 l 9 25 25 9 -25 9 -9 25 -9 -25 -25 -9 25 -9 z"/>
+    <path d="M 792 748 l 8 22 22 8 -22 8 -8 22 -8 -22 -22 -8 22 -8 z" fill="#c4b5fd"/>
+    <path d="M 786 262 l 6 17 17 6 -17 6 -6 17 -6 -17 -17 -6 17 -6 z" opacity="0.6"/>
+    <circle cx="272" cy="716" r="7" fill="#fb7185" opacity="0.55"/>
+    <circle cx="736" cy="286" r="5" fill="#a78bfa" opacity="0.55"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <!-- Stem and leaves sit behind the berry -->
+    <path d="M 505 388 C 494 306 516 228 552 160" fill="none" stroke="url(#stem)" stroke-width="30" stroke-linecap="round"/>
+    <path d="M 507 372 C 498 302 518 232 548 172" fill="none" stroke="#ede9fe" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+    <path d="M 498 380 C 430 392 334 346 280 240 C 380 212 474 258 516 364 Z" fill="url(#leafLeft)" stroke="#2e1065" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M 490 356 C 430 332 368 294 314 254" fill="none" stroke="#ddd6fe" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+    <path d="M 486 344 C 444 314 400 288 356 268" fill="none" stroke="#ddd6fe" stroke-width="4" stroke-linecap="round" opacity="0.35"/>
+    <path d="M 526 364 C 566 282 654 220 762 228 C 738 316 652 380 546 386 Z" fill="url(#leafRight)" stroke="#3b157f" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M 544 360 C 610 312 672 272 736 246" fill="none" stroke="#f5d0fe" stroke-width="7" stroke-linecap="round" opacity="0.5"/>
+    <path d="M 568 352 C 612 322 660 290 706 266" fill="none" stroke="#f5d0fe" stroke-width="4" stroke-linecap="round" opacity="0.3"/>
+
+    <!-- Berry bottom to top -->
+    <g>
+      <!-- bottom -->
+      <circle cx="512" cy="792" r="82" fill="#2a0714"/>
+      <circle cx="512" cy="792" r="68" fill="url(#berryDeep)" stroke="#3d0a1c" stroke-width="5"/>
+      <ellipse cx="489" cy="770" rx="21" ry="11" fill="#ffffff" opacity="0.4" transform="rotate(-30 489 770)" filter="url(#softSmall)"/>
+
+      <!-- lower row -->
+      <circle cx="414" cy="696" r="103" fill="#2a0714"/>
+      <circle cx="414" cy="696" r="90" fill="url(#berry)" stroke="#3d0a1c" stroke-width="5"/>
+      <ellipse cx="386" cy="668" rx="28" ry="14" fill="#ffffff" opacity="0.42" transform="rotate(-30 386 668)" filter="url(#softSmall)"/>
+
+      <circle cx="610" cy="696" r="103" fill="#2a0714"/>
+      <circle cx="610" cy="696" r="90" fill="url(#berryDeep)" stroke="#3d0a1c" stroke-width="5"/>
+      <ellipse cx="582" cy="668" rx="28" ry="14" fill="#ffffff" opacity="0.38" transform="rotate(-30 582 668)" filter="url(#softSmall)"/>
+
+      <!-- middle row -->
+      <circle cx="324" cy="576" r="114" fill="#2a0714"/>
+      <circle cx="324" cy="576" r="102" fill="url(#berryDeep)" stroke="#3d0a1c" stroke-width="5"/>
+      <ellipse cx="294" cy="545" rx="32" ry="16" fill="#ffffff" opacity="0.4" transform="rotate(-30 294 545)" filter="url(#softSmall)"/>
+
+      <circle cx="512" cy="572" r="114" fill="#2a0714"/>
+      <circle cx="512" cy="572" r="102" fill="url(#berry)" stroke="#3d0a1c" stroke-width="5"/>
+      <ellipse cx="480" cy="540" rx="34" ry="17" fill="#ffffff" opacity="0.45" transform="rotate(-30 480 540)" filter="url(#softSmall)"/>
+
+      <circle cx="700" cy="576" r="114" fill="#2a0714"/>
+      <circle cx="700" cy="576" r="102" fill="url(#berryDeep)" stroke="#3d0a1c" stroke-width="5"/>
+      <ellipse cx="670" cy="545" rx="32" ry="16" fill="#ffffff" opacity="0.38" transform="rotate(-30 670 545)" filter="url(#softSmall)"/>
+
+      <!-- top row -->
+      <circle cx="372" cy="448" r="106" fill="#2a0714"/>
+      <circle cx="372" cy="448" r="94" fill="url(#berry)" stroke="#3d0a1c" stroke-width="5"/>
+      <ellipse cx="343" cy="419" rx="30" ry="15" fill="#ffffff" opacity="0.46" transform="rotate(-30 343 419)" filter="url(#softSmall)"/>
+
+      <circle cx="652" cy="448" r="106" fill="#2a0714"/>
+      <circle cx="652" cy="448" r="94" fill="url(#berryDeep)" stroke="#3d0a1c" stroke-width="5"/>
+      <ellipse cx="623" cy="419" rx="30" ry="15" fill="#ffffff" opacity="0.4" transform="rotate(-30 623 419)" filter="url(#softSmall)"/>
+
+      <circle cx="512" cy="430" r="112" fill="#2a0714"/>
+      <circle cx="512" cy="430" r="100" fill="url(#berry)" stroke="#3d0a1c" stroke-width="5"/>
+      <ellipse cx="481" cy="397" rx="34" ry="17" fill="#ffffff" opacity="0.5" transform="rotate(-30 481 397)" filter="url(#softSmall)"/>
+      <path d="M 584 492 C 566 510 538 522 508 524" fill="none" stroke="#fb7185" stroke-width="6" stroke-linecap="round" opacity="0.35"/>
+    </g>
+  </g>
+
+  <!-- Small crown accent -->
+  <path d="M 512 118 L 532 148 L 512 178 L 492 148 Z" fill="url(#rim)" opacity="0.9"/>
+</svg>

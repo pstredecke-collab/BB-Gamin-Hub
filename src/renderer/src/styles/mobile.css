@@ -1,0 +1,316 @@
+/* ==========================================================================
+   Mobile & web-app layout (phones, tablets, installed PWA)
+   Desktop/Electron keeps its own layout above 720px.
+   ========================================================================== */
+
+.topbar__menu,
+.sidebar__close {
+  display: none;
+}
+
+.sidebar-backdrop {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
+  .app-frame {
+    height: 100vh;
+    height: 100dvh;
+  }
+
+  .app-frame::after {
+    inset: 0;
+  }
+
+  /* Compact titlebar without Windows window-control space */
+  .titlebar {
+    height: 30px;
+    padding: 0 12px;
+    -webkit-app-region: no-drag;
+  }
+
+  .titlebar__slash,
+  .titlebar__tag {
+    display: none;
+  }
+
+  .titlebar__left {
+    font-size: 10.5px;
+    gap: 7px;
+  }
+
+  /* Off-canvas navigation */
+  .app-body {
+    display: block;
+    position: relative;
+    /* Above the titlebar so the drawer and backdrop can cover it */
+    z-index: 70;
+  }
+
+  .app-main {
+    height: 100%;
+  }
+
+  .sidebar {
+    position: fixed;
+    inset: 0 auto 0 0;
+    z-index: 130;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: min(84vw, 300px);
+    height: 100%;
+    padding: 14px 13px calc(16px + env(safe-area-inset-bottom));
+    overflow-x: hidden;
+    overflow-y: auto;
+    transform: translateX(-106%);
+    transition: transform 0.22s ease;
+    box-shadow: 30px 0 70px rgba(0, 0, 0, 0.55);
+  }
+
+  .sidebar.is-open {
+    transform: translateX(0);
+  }
+
+  .sidebar__brand {
+    justify-content: flex-start;
+    padding: 2px 4px 4px;
+  }
+
+  .sidebar .brand-text {
+    display: flex;
+  }
+
+  .brand-text__name {
+    font-size: 19px;
+  }
+
+  .sidebar .nav-label {
+    display: block;
+  }
+
+  .sidebar .nav-item {
+    justify-content: flex-start;
+    padding: 0 12px;
+  }
+
+  .sidebar .nav-item:hover {
+    transform: none;
+  }
+
+  .sidebar .nav-item span {
+    display: inline;
+  }
+
+  .sidebar .nav-item .nav-count {
+    display: inline-flex;
+  }
+
+  .sidebar .sidebar-live {
+    display: flex;
+  }
+
+  .sidebar .sidebar-discord {
+    display: flex;
+  }
+
+  .sidebar .user-card {
+    justify-content: space-between;
+    padding: 6px 8px;
+  }
+
+  .sidebar .user-card__text {
+    display: flex;
+  }
+
+  .sidebar .user-card__logout {
+    display: inline-flex;
+  }
+
+  .sidebar__close {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 34px;
+    height: 34px;
+    margin-left: auto;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--text-2);
+  }
+
+  .sidebar-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 120;
+    padding: 0;
+    border: 0;
+    background: rgba(4, 3, 8, 0.68);
+    backdrop-filter: blur(3px);
+  }
+
+  /* Header */
+  .topbar {
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px 8px;
+  }
+
+  .topbar__menu {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--text);
+  }
+
+  .topbar__title {
+    flex: 1;
+  }
+
+  .topbar__title .eyebrow {
+    font-size: 10px;
+  }
+
+  .topbar__title h1 {
+    margin-top: 0;
+    font-size: 23px;
+  }
+
+  .topbar__title p {
+    display: none;
+  }
+
+  .topbar__actions {
+    display: none;
+  }
+
+  .page-scroll {
+    padding: 6px 12px calc(26px + env(safe-area-inset-bottom));
+  }
+
+  .announcement-stack {
+    padding: 0 12px 6px;
+  }
+
+  .maintenance-bar {
+    margin: 8px 12px 0;
+  }
+
+  /* Dense phone spacing */
+  .panel {
+    border-radius: 14px;
+  }
+
+  .panel-head {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .page-head {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .dash-hero {
+    padding: 18px 16px;
+  }
+
+  .dash-hero h2 {
+    font-size: 24px;
+  }
+
+  .stats-grid {
+    gap: 8px;
+  }
+
+  .games-grid {
+    gap: 8px;
+  }
+
+  .modal-backdrop {
+    align-items: flex-end;
+    padding: 8px;
+  }
+
+  .modal {
+    width: 100%;
+    max-height: 92dvh;
+    border-radius: 18px;
+  }
+
+  .modal__footer {
+    flex-wrap: wrap;
+  }
+
+  .modal__footer .btn {
+    flex: 1 1 auto;
+  }
+
+  /* Chat fills the remaining screen height */
+  .page-scroll--chat {
+    padding-bottom: calc(8px + env(safe-area-inset-bottom));
+  }
+
+  .chat-page,
+  .messages-page {
+    height: 100%;
+  }
+
+  .chat-panel {
+    min-height: 0;
+  }
+
+  .web-update-banner {
+    flex-wrap: wrap;
+    margin: 8px 12px 0;
+    padding: 8px 10px;
+  }
+
+  .web-update-banner__text span {
+    display: none;
+  }
+
+  .web-update-banner > .btn {
+    margin-left: 43px;
+  }
+
+  .app-frame--auth .web-update-banner {
+    margin: 8px 12px 0;
+  }
+
+  /* Admin tables stay usable with horizontal scroll */
+  .admin-table {
+    min-width: 620px;
+  }
+
+  .table-responsive,
+  .table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+@media (max-width: 420px) {
+  .games-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .topbar__title h1 {
+    font-size: 21px;
+  }
+}
