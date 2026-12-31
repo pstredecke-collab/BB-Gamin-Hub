@@ -1,3 +1,11 @@
+## Author
+
+Created and maintained by Pascal Stredecke.
+
+Copyright © 2026 Pascal Stredecke.
+
+
+
 # BEERENBANDE GAMING HUB (BB GAMING HUB)
 
 Windows-Desktop-Launcher für die Gameserver der Beerenbande-Community.
